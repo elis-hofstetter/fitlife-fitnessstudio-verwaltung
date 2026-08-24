@@ -1,0 +1,112 @@
+/* Grundeinstellungen der ganzen Seite */
+BODY {
+    font-family: Arial;
+    margin: 30px;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    position: relative;
+}
+
+/* Hauptüberschrift */
+h1 { color: #e0e0e0; }
+
+/* Untertitel */
+h2 {
+    border-bottom: 3px solid #555;
+    padding-bottom: 5px;
+    color: #e0e0e0;
+}
+
+/* Navigations-Bereich */
+#navigation {
+    margin-bottom: 20px;
+}
+
+/* Buttons in der Navigation */
+#navigation button {
+    margin-right: 10px;
+    padding: 8px 16px;
+    cursor: pointer;
+    background-color: #333;
+    color: #e0e0e0;
+    border: 1px solid #555;
+}
+
+/* Membership-Seite (anfangs versteckt) */
+#page-memberships {
+    display: none;
+}
+
+/* Die beiden Formulare */
+#member-form, #membership-form {
+    border: 1px solid #444;
+    padding: 16px;
+    margin-bottom: 20px;
+    margin-top: 12px;
+    background-color: #2a2a2a;
+    display: none;
+}
+
+/* "Neue Member/-ships"-Buttons */
+#btn-new-member, #btn-new-membership {
+    margin-bottom: 4px;
+}
+
+/* Eingabefelder in den Formularen */
+#member-form input, #member-form select,
+#membership-form input, #membership-form select {
+    margin-bottom: 6px;
+    padding: 4px;
+    border: 1px solid #555;
+    background-color: #333;
+    color: #e0e0e0;
+}
+
+/* Alle Buttons */
+button {
+    padding: 6px 14px;
+    cursor: pointer;
+    margin-right: 6px;
+    background-color: #333;
+    color: #e0e0e0;
+    border: 1px solid #555;
+}
+
+/* Tabellen-Kopfzeile */
+#tblMembers thead tr td,
+#tblMemberships thead tr td {
+    font-weight: bold;
+    border-bottom: 3px solid #555;
+    padding-top: 10px;
+}
+
+/* Zeilen Farbwechsle */
+#tblMembers tbody tr:nth-child(even),
+#tblMemberships tbody tr:nth-child(even) {
+    background: #2a2a2a;
+}
+
+/* Tabellen-Zellen */
+#tblMembers tbody tr td,
+#tblMemberships tbody tr td {
+    padding: 6px 12px;
+    vertical-align: top;
+}
+
+/* Erfolgsmeldungs-Box */
+#msg {
+    background-color: #2d4a2d;
+    color: lightgreen;
+    padding: 8px;
+    margin-bottom: 10px;
+    display: none;
+}
+
+/* Logo oben rechts */
+#logo {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 220px;
+    border-radius: 10px;
+}

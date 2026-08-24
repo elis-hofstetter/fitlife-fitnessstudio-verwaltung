@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Fitnessstudio Verwaltung</title>
+<link rel="stylesheet" href="css/main.css"><!-- css Einbindung -->
+</head>
+<body>
+<!-- Logo und titel -->
+<img src="images/logo.png" alt="FitLife Logo" id="logo"><h1>Fitnessstudio Verwaltung</h1>
+
+<!-- Seiten Navigations buttons -->
+<div id="navigation">
+    <button onclick="javascript:showPage('members')">Mitglieder</button>
+    <button onclick="javascript:showPage('memberships')">Memberships</button>
+</div>
+
+<!-- box für Meldungen -->
+<div id="msg"></div>
+
+<!-- Seite 1 Members -->
+<div id="page-members">
+    <h2>Mitglieder</h2>
+	
+	<!-- Button der Member Formular ein und ausblendet-->
+    <button onclick="javascript:toggleMemberForm()" id="btn-new-member">+ Neues Mitglied erfassen</button>
+
+	<!-- Formular Member erfassen/ bearbeiten-->
+    <div id="member-form">
+        <h3 id="form-member-title">Neues Mitglied erfassen</h3>
+        <input type="hidden" id="member-id">
+        <p>
+            Vorname: <input type="text" id="member-firstname"><br>
+            Nachname: <input type="text" id="member-lastname"><br>
+            E-Mail: <input type="email" id="member-email"><br>
+            Status:
+            <select id="member-active">
+                <option value="true">Aktiv</option>
+                <option value="false">Inaktiv</option>
+            </select>
+        </p>
+        <button onclick="javascript:saveMember()">Speichern</button>
+        <button onclick="javascript:cancelMemberForm()">Abbrechen</button>
+    </div>
+
+	<!-- Tabelle der Mitglieder -->
+    <table id="tblMembers">
+        <thead>
+            <tr>
+                <td>ID</td>
+                <td>Vorname</td>
+                <td>Nachname</td>
+                <td>E-Mail</td>
+                <td>Status</td>
+                <td>Aktionen</td>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</div>
+
+<!-- Seite 2 Memberships -->
+<div id="page-memberships">
+    <h2>Memberships</h2>
+	
+	<!-- Button Formular ein und ausblenden -->
+    <button onclick="javascript:toggleMembershipForm()" id="btn-new-membership">+ Neue Membership erfassen</button>
+	
+	<!-- membership Formular -->
+    <div id="membership-form">
+        <h3 id="form-ms-title">Neue Membership erfassen</h3>
+        <input type="hidden" id="ms-id">
+        <p>
+            Mitglied: <select id="ms-memberId"></select><br>
+            Typ:
+            <select id="ms-type">
+                <option value="BASIC">BASIC – CHF 39.00</option>
+                <option value="PREMIUM">PREMIUM – CHF 69.00</option>
+            </select><br>
+            Startdatum: <input type="date" id="ms-startDate"><br>
+            Enddatum: <input type="date" id="ms-endDate"><br>
+            Status:
+            <select id="ms-active">
+                <option value="true">Aktiv</option>
+                <option value="false">Inaktiv</option>
+            </select>
+        </p>
+        <button onclick="javascript:saveMembership()">Speichern</button>
+        <button onclick="javascript:cancelMembershipForm()">Abbrechen</button>
+    </div>
+
+	<!-- Tasbelle mit Memberships  -->
+    <table id="tblMemberships">
+        <thead>
+            <tr>
+                <td>ID</td>
+                <td>Mitglied</td>
+                <td>Typ</td>
+                <td>Preis (CHF)</td>
+                <td>Startdatum</td>
+                <td>Enddatum</td>
+                <td>Status</td>
+                <td>Aktionen</td>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</div>
+
+<!-- Jquery einbinden, und danach eigenn Code -->
+<script src="https://code.jquery.com/jquery-3.5.1.js" 
+    integrity="sha256-QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc="
+    crossorigin="anonymous"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
